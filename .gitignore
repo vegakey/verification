@@ -1,0 +1,14 @@
+# Generated verification evidence and local tool caches
+/target/
+/.lake/
+/node_modules/
+*.olean
+*.ilean
+*.log
+
+# Local environment and editor files
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/

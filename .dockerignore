@@ -1,0 +1,7 @@
+# Keep generated evidence and local repository data out of image builds.
+.git/
+target/
+.lake/
+node_modules/
+.env
+.env.*
